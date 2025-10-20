@@ -1,0 +1,359 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.forms\\model\\ui\\uiproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|solutionrelative:estoque.forms\\model\\ui\\uiproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.forms\\model\\style\\custom\\stylization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|solutionrelative:estoque.forms\\model\\style\\custom\\stylization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.forms\\model\\style\\objects\\stylewinform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|solutionrelative:estoque.forms\\model\\style\\objects\\stylewinform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.forms\\model\\style\\objects\\style_textbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|solutionrelative:estoque.forms\\model\\style\\objects\\style_textbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.forms\\model\\style\\objects\\style_panel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|solutionrelative:estoque.forms\\model\\style\\objects\\style_panel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.forms\\model\\style\\objects\\style_groupbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|solutionrelative:estoque.forms\\model\\style\\objects\\style_groupbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.forms\\model\\style\\objects\\style_grid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|solutionrelative:estoque.forms\\model\\style\\objects\\style_grid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.forms\\model\\style\\objects\\style_button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|solutionrelative:estoque.forms\\model\\style\\objects\\style_button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.forms\\form\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|solutionrelative:estoque.forms\\form\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.forms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|solutionrelative:estoque.forms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.forms\\estoque.forms.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|solutionrelative:estoque.forms\\estoque.forms.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\estoque.forms\\form\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A05E8F7D-844E-4E71-A213-EC5C47FBB17D}|Estoque.Forms\\Estoque.Forms.csproj|solutionrelative:estoque.forms\\form\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974772EF-B59C-4C2A-B43A-FFBC025D10A5}|Estoque.Domain\\Estoque.Domain.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.domain\\entities\\enums\\enumstock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{974772EF-B59C-4C2A-B43A-FFBC025D10A5}|Estoque.Domain\\Estoque.Domain.csproj|solutionrelative:estoque.domain\\entities\\enums\\enumstock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974772EF-B59C-4C2A-B43A-FFBC025D10A5}|Estoque.Domain\\Estoque.Domain.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.domain\\interfaces\\idbo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{974772EF-B59C-4C2A-B43A-FFBC025D10A5}|Estoque.Domain\\Estoque.Domain.csproj|solutionrelative:estoque.domain\\interfaces\\idbo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974772EF-B59C-4C2A-B43A-FFBC025D10A5}|Estoque.Domain\\Estoque.Domain.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.domain\\entities\\dbocategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{974772EF-B59C-4C2A-B43A-FFBC025D10A5}|Estoque.Domain\\Estoque.Domain.csproj|solutionrelative:estoque.domain\\entities\\dbocategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974772EF-B59C-4C2A-B43A-FFBC025D10A5}|Estoque.Domain\\Estoque.Domain.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.domain\\entities\\dboproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{974772EF-B59C-4C2A-B43A-FFBC025D10A5}|Estoque.Domain\\Estoque.Domain.csproj|solutionrelative:estoque.domain\\entities\\dboproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974772EF-B59C-4C2A-B43A-FFBC025D10A5}|Estoque.Domain\\Estoque.Domain.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.domain\\entities\\dbobase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{974772EF-B59C-4C2A-B43A-FFBC025D10A5}|Estoque.Domain\\Estoque.Domain.csproj|solutionrelative:estoque.domain\\entities\\dbobase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974772EF-B59C-4C2A-B43A-FFBC025D10A5}|Estoque.Domain\\Estoque.Domain.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{974772EF-B59C-4C2A-B43A-FFBC025D10A5}|Estoque.Domain\\Estoque.Domain.csproj|solutionrelative:estoque.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974772EF-B59C-4C2A-B43A-FFBC025D10A5}|Estoque.Domain\\Estoque.Domain.csproj|d:\\1- meus projetos\\meus portfolios\\pessoal\\estoque\\estoque.domain\\estoque.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{974772EF-B59C-4C2A-B43A-FFBC025D10A5}|Estoque.Domain\\Estoque.Domain.csproj|solutionrelative:estoque.domain\\estoque.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UIProduct.cs [Projeto]",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\UI\\UIProduct.cs",
+              "RelativeDocumentMoniker": "Estoque.Forms\\Model\\UI\\UIProduct.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\UI\\UIProduct.cs [Projeto]",
+              "RelativeToolTip": "Estoque.Forms\\Model\\UI\\UIProduct.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T22:27:23.45Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StyleWinForm.cs",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\Style\\Objects\\StyleWinForm.cs",
+              "RelativeDocumentMoniker": "Estoque.Forms\\Model\\Style\\Objects\\StyleWinForm.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\Style\\Objects\\StyleWinForm.cs",
+              "RelativeToolTip": "Estoque.Forms\\Model\\Style\\Objects\\StyleWinForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T22:26:09.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Style_TextBox.cs",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\Style\\Objects\\Style_TextBox.cs",
+              "RelativeDocumentMoniker": "Estoque.Forms\\Model\\Style\\Objects\\Style_TextBox.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\Style\\Objects\\Style_TextBox.cs",
+              "RelativeToolTip": "Estoque.Forms\\Model\\Style\\Objects\\Style_TextBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T22:26:04.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Style_Panel.cs",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\Style\\Objects\\Style_Panel.cs",
+              "RelativeDocumentMoniker": "Estoque.Forms\\Model\\Style\\Objects\\Style_Panel.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\Style\\Objects\\Style_Panel.cs",
+              "RelativeToolTip": "Estoque.Forms\\Model\\Style\\Objects\\Style_Panel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T22:26:00.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Style_GroupBox.cs",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\Style\\Objects\\Style_GroupBox.cs",
+              "RelativeDocumentMoniker": "Estoque.Forms\\Model\\Style\\Objects\\Style_GroupBox.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\Style\\Objects\\Style_GroupBox.cs",
+              "RelativeToolTip": "Estoque.Forms\\Model\\Style\\Objects\\Style_GroupBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T22:25:55.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Style_Grid.cs",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\Style\\Objects\\Style_Grid.cs",
+              "RelativeDocumentMoniker": "Estoque.Forms\\Model\\Style\\Objects\\Style_Grid.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\Style\\Objects\\Style_Grid.cs",
+              "RelativeToolTip": "Estoque.Forms\\Model\\Style\\Objects\\Style_Grid.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T22:25:43.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Style_Button.cs",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\Style\\Objects\\Style_Button.cs",
+              "RelativeDocumentMoniker": "Estoque.Forms\\Model\\Style\\Objects\\Style_Button.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\Style\\Objects\\Style_Button.cs",
+              "RelativeToolTip": "Estoque.Forms\\Model\\Style\\Objects\\Style_Button.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T22:25:37.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Program.cs",
+              "RelativeDocumentMoniker": "Estoque.Forms\\Program.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Program.cs",
+              "RelativeToolTip": "Estoque.Forms\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T22:25:14.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Stylization.cs",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\Style\\Custom\\Stylization.cs",
+              "RelativeDocumentMoniker": "Estoque.Forms\\Model\\Style\\Custom\\Stylization.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Model\\Style\\Custom\\Stylization.cs",
+              "RelativeToolTip": "Estoque.Forms\\Model\\Style\\Custom\\Stylization.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T22:25:03.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Estoque.Forms.csproj",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Estoque.Forms.csproj",
+              "RelativeDocumentMoniker": "Estoque.Forms\\Estoque.Forms.csproj",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Estoque.Forms.csproj",
+              "RelativeToolTip": "Estoque.Forms\\Estoque.Forms.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T22:20:34.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MenuForm.cs",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Form\\MenuForm.cs",
+              "RelativeDocumentMoniker": "Estoque.Forms\\Form\\MenuForm.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Form\\MenuForm.cs",
+              "RelativeToolTip": "Estoque.Forms\\Form\\MenuForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T22:18:28.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EnumStock.cs",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Domain\\Entities\\Enums\\EnumStock.cs",
+              "RelativeDocumentMoniker": "Estoque.Domain\\Entities\\Enums\\EnumStock.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Domain\\Entities\\Enums\\EnumStock.cs",
+              "RelativeToolTip": "Estoque.Domain\\Entities\\Enums\\EnumStock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T22:14:16.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IDbo.cs",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Domain\\Interfaces\\IDbo.cs",
+              "RelativeDocumentMoniker": "Estoque.Domain\\Interfaces\\IDbo.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Domain\\Interfaces\\IDbo.cs",
+              "RelativeToolTip": "Estoque.Domain\\Interfaces\\IDbo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T20:26:42.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DboCategory.cs",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Domain\\Entities\\DboCategory.cs",
+              "RelativeDocumentMoniker": "Estoque.Domain\\Entities\\DboCategory.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Domain\\Entities\\DboCategory.cs",
+              "RelativeToolTip": "Estoque.Domain\\Entities\\DboCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T20:23:42.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Estoque.Domain\\Entities\\Product.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "Estoque.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T16:31:23.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DboProduct.cs",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Domain\\Entities\\DboProduct.cs",
+              "RelativeDocumentMoniker": "Estoque.Domain\\Entities\\DboProduct.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Domain\\Entities\\DboProduct.cs",
+              "RelativeToolTip": "Estoque.Domain\\Entities\\DboProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T16:43:24.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DboBase.cs",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Domain\\Entities\\DboBase.cs",
+              "RelativeDocumentMoniker": "Estoque.Domain\\Entities\\DboBase.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Domain\\Entities\\DboBase.cs",
+              "RelativeToolTip": "Estoque.Domain\\Entities\\DboBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T16:31:47.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Estoque.Domain.csproj",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Domain\\Estoque.Domain.csproj",
+              "RelativeDocumentMoniker": "Estoque.Domain\\Estoque.Domain.csproj",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Domain\\Estoque.Domain.csproj",
+              "RelativeToolTip": "Estoque.Domain\\Estoque.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T16:30:54.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MenuForm.cs [Design]",
+              "DocumentMoniker": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Form\\MenuForm.cs",
+              "RelativeDocumentMoniker": "Estoque.Forms\\Form\\MenuForm.cs",
+              "ToolTip": "D:\\1- MEUS PROJETOS\\Meus Portfolios\\Pessoal\\Estoque\\Estoque.Forms\\Form\\MenuForm.cs [Design]",
+              "RelativeToolTip": "Estoque.Forms\\Form\\MenuForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T22:18:10.023Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

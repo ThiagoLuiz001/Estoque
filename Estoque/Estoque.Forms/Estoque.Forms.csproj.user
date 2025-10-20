@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Form\MenuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Model\Style\Objects\StyleWinForm.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Model\Style\Objects\Style_Button.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Model\Style\Objects\Style_Grid.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Model\Style\Objects\Style_GroupBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Model\Style\Objects\Style_Panel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Model\Style\Objects\Style_TextBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Model\UI\UIProduct.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
